@@ -18,6 +18,6 @@
 
 ## Action items for the future:
 
-- Explore deeper explainability on CNN baseline
-- Train YOLO models
-- Evaluate the models on the heldout data
+- Explore deeper explainability on CNN baseline (Zahra)
+- Train YOLO models (Fahim)
+- Evaluate the models on the held-out data (Lloyd)
